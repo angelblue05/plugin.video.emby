@@ -480,7 +480,7 @@ msgstr ""
 
 msgctxt "#33036"
 msgid "Add-on (default)"
-msgstr "Insticksmodul (standard)"
+msgstr "Tillägg (standard)"
 
 msgctxt "#33037"
 msgid "Native (direct paths)"
@@ -686,11 +686,11 @@ msgstr ""
 
 msgctxt "#33112"
 msgid "Applies to Native and Add-on playback mode"
-msgstr "Gäller uppspelningslägena Inbyggt och Insticksmodul"
+msgstr "Gäller uppspelningslägena Inbyggt och Tillägg"
 
 msgctxt "#33113"
 msgid "Applies to Add-on playback mode only"
-msgstr "Gäller endast uppspelningsläget Insticksmodul"
+msgstr "Gäller endast uppspelningsläget Tillägg"
 
 msgctxt "#33114"
 msgid "Enable external subtitles"
