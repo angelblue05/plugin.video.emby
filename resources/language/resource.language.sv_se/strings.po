@@ -4,14 +4,14 @@
 # Addon Provider: angelblue05
 # Translators:
 # lokis l <loke@invalidoz.com>, 2019
-# Daniel Nylander <po@danielnylander.se>, 2025
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: Emby for Kodi\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "PO-Revision-Date: 2018-09-07 20:10+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2025\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/emby-for-kodi/teams/91090/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -65,7 +65,7 @@ msgstr "Bekräfta filborttagning"
 
 msgctxt "#30114"
 msgid "Offer delete after playback"
-msgstr "Erbjudande om radering efter uppspelning"
+msgstr "Fråga om borttagning efter uppspelning"
 
 msgctxt "#30115"
 msgid "For Episodes"
@@ -77,7 +77,7 @@ msgstr "För filmer"
 
 msgctxt "#30157"
 msgid "Enable enhanced artwork (i.e. cover art)"
-msgstr "Aktivera förbättrade illustrationer (t.ex. omslagsbilder)"
+msgstr "Aktivera förbättrat bildmaterial (t.ex. omslagsbilder)"
 
 msgctxt "#30160"
 msgid "Video quality"
@@ -85,7 +85,7 @@ msgstr "Videokvalitet"
 
 msgctxt "#30170"
 msgid "Recently Added TV Shows"
-msgstr "Nyligen tillagda TV-serier"
+msgstr "Nyligen tillagda tv-serier"
 
 msgctxt "#30171"
 msgid "In Progress TV Shows"
@@ -117,7 +117,7 @@ msgstr "Favoritfilmer"
 
 msgctxt "#30181"
 msgid "Favorite Shows"
-msgstr "Favoritprogram"
+msgstr "Favoritserier"
 
 msgctxt "#30182"
 msgid "Favorite Episodes"
@@ -125,7 +125,7 @@ msgstr "Favoritavsnitt"
 
 msgctxt "#30185"
 msgid "Boxsets"
-msgstr "Omslag"
+msgstr "Filmsamlingar"
 
 msgctxt "#30189"
 msgid "Unwatched Movies"
@@ -197,7 +197,7 @@ msgstr "Emby-alternativ"
 
 msgctxt "#30402"
 msgid "Emby transcode"
-msgstr "Emby omkodning"
+msgstr "Emby-omkodning"
 
 msgctxt "#30405"
 msgid "Add to favorites"
@@ -253,15 +253,15 @@ msgstr "Uppspelningsläge"
 
 msgctxt "#30512"
 msgid "Enable artwork caching"
-msgstr "Aktivera cachelagring av konstverk"
+msgstr "Aktivera cachelagring av bildmaterial"
 
 msgctxt "#30515"
 msgid "Paging - max items requested (default: 15)"
-msgstr "Paging - max antal begärda objekt (standard: 15)"
+msgstr "Sidindelning – max antal begärda objekt (standard: 15)"
 
 msgctxt "#30516"
 msgid "Playback"
-msgstr "Spela"
+msgstr "Uppspelning"
 
 msgctxt "#30517"
 msgid "Network credentials"
@@ -273,7 +273,7 @@ msgstr "Aktivera biografläge"
 
 msgctxt "#30519"
 msgid "Ask to play trailers"
-msgstr "Fråga om att få spela trailers"
+msgstr "Fråga om filmtrailers ska spelas upp"
 
 msgctxt "#30520"
 msgid "Skip the delete confirmation (use at your own risk)"
@@ -281,7 +281,7 @@ msgstr "Hoppa över raderingsbekräftelsen (använd på egen risk)"
 
 msgctxt "#30521"
 msgid "Jump back on resume (in seconds)"
-msgstr "Hopp tillbaka på återupptagningen (i sekunder)"
+msgstr "Hoppa tillbaka vid återupptagning (i sekunder)"
 
 msgctxt "#30522"
 msgid "Transcode H265/HEVC"
@@ -289,7 +289,7 @@ msgstr "Omkoda H265/HEVC"
 
 msgctxt "#30527"
 msgid "Ignore specials in next episodes"
-msgstr "Ignorera specialerbjudanden i nästa avsnitt"
+msgstr "Ignorera specialavsnitt bland kommande avsnitt"
 
 msgctxt "#30528"
 msgid "Permanent users"
@@ -301,27 +301,27 @@ msgstr "Startfördröjning (i sekunder)"
 
 msgctxt "#30530"
 msgid "Enable server restart message"
-msgstr "Aktivera meddelande om omstart av server"
+msgstr "Aktivera meddelande vid omstart av servern"
 
 msgctxt "#30531"
 msgid "Enable new content"
-msgstr "Aktivera nytt innehåll"
+msgstr "Aktivera aviseringar om nytt innehåll"
 
 msgctxt "#30532"
 msgid "Duration of the video library pop up"
-msgstr "Varaktighet för popup-fönstret för videobiblioteket"
+msgstr "Visningstid för popup-fönstret i videobiblioteket"
 
 msgctxt "#30533"
 msgid "Duration of the music library pop up"
-msgstr "Varaktighet för popup-fönstret för musikbiblioteket"
+msgstr "Visningstid för popup-fönstret i musikbiblioteket"
 
 msgctxt "#30534"
 msgid "Notifications (in seconds)"
-msgstr "Notifieringar (i sekunder)"
+msgstr "Aviseringar (i sekunder)"
 
 msgctxt "#30535"
 msgid "Generate a new device Id"
-msgstr "Generera ett nytt enhets-ID"
+msgstr "Skapa ett nytt enhets-ID"
 
 msgctxt "#30536"
 msgid "Allow the screensaver during syncs"
@@ -341,7 +341,7 @@ msgstr "Användarnamn eller e-postadress"
 
 msgctxt "#30545"
 msgid "Enable server offline"
-msgstr "Aktivera server offline"
+msgstr "Aktivera avisering vid serveravbrott"
 
 msgctxt "#30547"
 msgid "Display message"
@@ -480,11 +480,11 @@ msgstr ""
 
 msgctxt "#33036"
 msgid "Add-on (default)"
-msgstr "Tillägg (standard)"
+msgstr "Insticksmodul (standard)"
 
 msgctxt "#33037"
 msgid "Native (direct paths)"
-msgstr "Inbyggd (direkta sökvägar)"
+msgstr "Inbyggt (direkta sökvägar)"
 
 msgctxt "#33039"
 msgid "Enable music library?"
@@ -496,11 +496,11 @@ msgstr "Det kan ta lite tid att köra cachelagringsprocessen. Fortsätta ändå?
 
 msgctxt "#33044"
 msgid "Reset existing artwork cache?"
-msgstr "Återställer du befintlig cache för konstverk?"
+msgstr "Rensa befintlig bildmaterialcache?"
 
 msgctxt "#33045"
 msgid "Updating artwork cache"
-msgstr "Uppdatering av konstverkens cache"
+msgstr "Uppdaterar bildmaterialcachen"
 
 msgctxt "#33046"
 msgid "Waiting for threads to exit"
@@ -534,7 +534,7 @@ msgstr "Utför återställning av lokal databas"
 
 msgctxt "#33059"
 msgid "Cache all artwork"
-msgstr "Mellanlagra alla omslagsbilder"
+msgstr "Cachelagra allt bildmaterial"
 
 msgctxt "#33060"
 msgid "Sync theme media"
@@ -621,9 +621,9 @@ msgid ""
 " updates at startup. This setting can be found in the add-on settings > sync"
 " options > Enable Kodi Companion."
 msgstr ""
-"Installera serverpluginet Kodi Companion för att automatiskt tillämpa "
-"uppdateringar av Emby-biblioteket vid uppstart. Den här inställningen finns "
-"i tilläggsinställningarna > Synkroniseringsalternativ > Aktivera Kodi "
+"Installera serverinsticksmodulen Kodi Companion så att uppdateringar av "
+"Emby-biblioteket tillämpas automatiskt vid start. Inställningen finns under "
+"Insticksmodulens inställningar > Synkroniseringsalternativ > Aktivera Kodi "
 "Companion."
 
 msgctxt "#33100"
@@ -651,7 +651,8 @@ msgstr ""
 
 msgctxt "#33104"
 msgid "Find more info in the github wiki/Create-and-restore-from-backup."
-msgstr "Mer information finns i github-wikin/Create-and-restore-from-backup."
+msgstr ""
+"Mer information finns i GitHub-wikin under Create-and-restore-from-backup."
 
 msgctxt "#33105"
 msgid "Enable the context menu"
@@ -671,11 +672,11 @@ msgstr "Meddelanden fördröjs under videouppspelning (utom live-tv)."
 
 msgctxt "#33109"
 msgid "Plugin"
-msgstr "Tillägg"
+msgstr "Insticksmodul"
 
 msgctxt "#33110"
 msgid "Restart Kodi to take effect."
-msgstr "Starta om Kodi för att få effekt."
+msgstr "Starta om Kodi för att ändringen ska börja gälla."
 
 msgctxt "#33111"
 msgid "Reset the local database to apply the playback mode change."
@@ -685,11 +686,11 @@ msgstr ""
 
 msgctxt "#33112"
 msgid "Applies to Native and Add-on playback mode"
-msgstr "Gäller för uppspelningsläge för inbyggd och tillägg"
+msgstr "Gäller uppspelningslägena Inbyggt och Insticksmodul"
 
 msgctxt "#33113"
 msgid "Applies to Add-on playback mode only"
-msgstr "Gäller endast uppspelningsläget för tillägg"
+msgstr "Gäller endast uppspelningsläget Insticksmodul"
 
 msgctxt "#33114"
 msgid "Enable external subtitles"
@@ -701,15 +702,15 @@ msgstr "Justera för fjärranslutning"
 
 msgctxt "#33116"
 msgid "Compress artwork (reduces quality)"
-msgstr "Komprimera omslagsbilder (minskar kvaliteten)"
+msgstr "Komprimera bildmaterial (försämrar kvaliteten)"
 
 msgctxt "#33117"
 msgid ""
 "Enable artwork caching? If not, Kodi will still cache your artwork at a "
 "slower pace."
 msgstr ""
-"Aktivera cachelagring av konstverk? Om inte, kommer Kodi fortfarande att "
-"cachelagra dina konstverk i en långsammare takt."
+"Aktivera cachelagring av bildmaterial? Annars cachelagrar Kodi fortfarande "
+"bildmaterialet, men långsammare."
 
 msgctxt "#33118"
 msgid ""
@@ -779,7 +780,7 @@ msgstr ""
 msgctxt "#33129"
 msgid "You can sync libraries by launching the Emby add-on > Add libraries."
 msgstr ""
-"Du kan synkronisera bibliotek genom att starta Emby-tillägget > Lägg till "
+"Du kan synkronisera bibliotek via Emby-insticksmodulen > Lägg till "
 "bibliotek."
 
 msgctxt "#33130"
@@ -822,9 +823,10 @@ msgid ""
 "Kodi companion. Launch the add-on and update libraries (or per library). To "
 "remove content, you'll need to repair the library."
 msgstr ""
-"Du kan uppdatera ditt bibliotek manuellt snarare än att lita på serverplugin"
-" Kodi companion. Starta tillägget och uppdatera bibliotek (eller per "
-"bibliotek). För att ta bort innehåll måste du reparera biblioteket."
+"Du kan uppdatera biblioteket manuellt i stället för att förlita dig på "
+"serverinsticksmodulen Kodi Companion. Öppna insticksmodulen och uppdatera "
+"biblioteken (eller ett bibliotek i taget). Reparera biblioteket om du vill "
+"ta bort innehåll."
 
 msgctxt "#33139"
 msgid "Update libraries"
@@ -848,7 +850,7 @@ msgstr "Aktivera möjligheten att radera"
 
 msgctxt "#33144"
 msgid "Removing library"
-msgstr "Ta bort bibliotek"
+msgstr "Tar bort biblioteket"
 
 msgctxt "#33145"
 msgid ""
@@ -856,9 +858,9 @@ msgid ""
 "installation and that you have path substitution configured on your server. "
 "For more information, check the FAQ in Emby for Kodi's github wiki."
 msgstr ""
-"Kontrollera att dina Emby-serverbibliotek är tillgängliga för din Kodi-"
-"installation och att du har konfigurerat sökvägsersättning på din server. "
-"För mer information, se Vanliga frågor i Emby för Kodis github-wiki."
+"Kontrollera att Kodi-installationen har åtkomst till biblioteken på Emby-"
+"servern och att sökvägsersättning är konfigurerad på servern. Mer "
+"information finns i vanliga frågor i Emby for Kodi:s GitHub-wiki."
 
 msgctxt "#33146"
 msgid "Unable to connect to Emby."
@@ -974,7 +976,7 @@ msgstr "Osedda"
 
 msgctxt "#33171"
 msgid "By first letter"
-msgstr "Efter första bokstaven"
+msgstr "Efter begynnelsebokstav"
 
 msgctxt "#33172"
 msgid ""
@@ -982,27 +984,26 @@ msgid ""
 "seeing new content. It might be faster to update your libraries via "
 "launching the Emby add-on > update libraries. Proceed anyway?"
 msgstr ""
-"Du har {number} uppdateringar som väntar. Det kan ta ett litet tag innan du "
-"ser nytt innehåll. Det kan gå snabbare att uppdatera dina bibliotek genom "
-"att starta Emby-tillägget > uppdatera bibliotek. Fortsätter du ändå?"
+"Du har {number} väntande uppdateringar. Det kan dröja en stund innan det nya"
+" innehållet visas. Det kan gå snabbare att uppdatera biblioteken via Emby-"
+"insticksmodulen > Uppdatera bibliotek. Vill du fortsätta ändå?"
 
 msgctxt "#33173"
 msgid "Forget about the previous sync? This is not recommended."
 msgstr ""
-"Har du glömt bort den tidigare synkroniseringen? Detta är inte att "
-"rekommendera."
+"Vill du glömma den föregående synkroniseringen? Det rekommenderas inte."
 
 msgctxt "#33174"
 msgid "Paging - download threads (default: 3)"
-msgstr "Paging - ladda ner trådar (standard: 3)"
+msgstr "Sidindelning – antal nedladdningstrådar (standard: 3)"
 
 msgctxt "#33175"
 msgid ""
 "Paging tip: Each download thread requests your max items value from Emby at "
 "the same time."
 msgstr ""
-"Paging-tips: Varje nedladdningstråd begär ditt maximala föremålsvärde från "
-"Emby samtidigt."
+"Tips om sidindelning: Varje nedladdningstråd begär samtidigt det angivna "
+"maxantalet objekt från Emby."
 
 msgctxt "#33176"
 msgid "Update or repair your libraries to apply the changes below."
@@ -1015,7 +1016,7 @@ msgstr "Visa förloppsindikatorn om uppdateringsantalet är större än"
 
 msgctxt "#33178"
 msgid "Processing updates"
-msgstr "Uppdateringar av bearbetningen"
+msgstr "Bearbetar uppdateringar"
 
 msgctxt "#33179"
 msgid "Force transcode"
@@ -1102,7 +1103,7 @@ msgstr "Emby uppspelning"
 
 msgctxt "#33202"
 msgid "Music database rescan patch"
-msgstr "Musikdatabas rescan patch"
+msgstr "Patch för omskanning av musikdatabasen"
 
 msgctxt "#33203"
 msgid "Task succeeded!"
@@ -1114,11 +1115,11 @@ msgstr "Uppgiften misslyckades!"
 
 msgctxt "#33205"
 msgid "Enable simple play (external player friendly)"
-msgstr "Aktivera enkel uppspelning (vänlig för externa spelare)"
+msgstr "Aktivera enkel uppspelning (anpassad för externa spelare)"
 
 msgctxt "#33206"
 msgid "Transcode 10-bit (H264)"
-msgstr "Omkoda 10-bitars (H264)"
+msgstr "Omkoda 10-bitarsvideo (H.264)"
 
 msgctxt "#33207"
 msgid "Ask to proceed with sync if count greater than"
@@ -1127,7 +1128,7 @@ msgstr ""
 
 msgctxt "#33208"
 msgid "Transcode 10-bit (H265/HEVC)"
-msgstr "Omkoda 10-bitars (H265/HEVC)"
+msgstr "Omkoda 10-bitarsvideo (H.265/HEVC)"
 
 msgctxt "#33209"
 msgid "Play remote urls using Emby"
@@ -1135,7 +1136,7 @@ msgstr "Spela upp fjärrwebbadresser med Emby"
 
 msgctxt "#33210"
 msgid "Display hidden users in selection"
-msgstr "Visa dolda användare i markering"
+msgstr "Visa dolda användare i listan"
 
 msgctxt "#33211"
 msgid "Reset patch update"
@@ -1143,7 +1144,7 @@ msgstr "Återställ uppdatering av patch"
 
 msgctxt "#33212"
 msgid "Latest release"
-msgstr "Senaste utgåvan"
+msgstr "Senaste versionen"
 
 msgctxt "#33213"
 msgid "Enable label for multi-episodes. i.e. | # | title"
@@ -1151,15 +1152,15 @@ msgstr "Aktivera etikett för flera episoder, t.ex. | # | titel"
 
 msgctxt "#33214"
 msgid "Transcode Divx (MSMPEG4V3)"
-msgstr "Omkoda Divx (MSMPEG4V3)"
+msgstr "Omkoda DivX (MSMPEG4V3)"
 
 msgctxt "#33215"
 msgid "Transcode Xvid (MPEG4)"
-msgstr "Omkoda Xvid (MPEG4)"
+msgstr "Omkoda Xvid (MPEG-4)"
 
 msgctxt "#33216"
 msgid "Transcode Dvd (MPEG2)"
-msgstr "Omkoda Dvd (MPEG2)"
+msgstr "Omkoda DVD (MPEG-2)"
 
 msgctxt "#33217"
 msgid ""
