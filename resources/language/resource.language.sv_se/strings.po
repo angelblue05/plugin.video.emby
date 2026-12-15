@@ -452,8 +452,8 @@ msgid ""
 "Detected the database needs to be recreated for this version of Emby for "
 "Kodi. Proceed?"
 msgstr ""
-"Upptäckte att databasen måste återskapas för den här versionen av Emby for "
-"Kodi. Fortsätta?"
+"Databasen måste återskapas för den här versionen av Emby för Kodi. Vill du "
+"fortsätta?"
 
 msgctxt "#33023"
 msgid "Emby for Kodi will not work correctly until the database is reset."
@@ -748,7 +748,7 @@ msgstr "Synkronisera bibliotek till Kodi"
 
 msgctxt "#33124"
 msgid "Include people (slow)"
-msgstr "Inkludera människor (långsamt)"
+msgstr "Inkludera personer (långsamt)"
 
 msgctxt "#33125"
 msgid ""
@@ -1032,7 +1032,7 @@ msgstr "Startar om för att installera programfixen"
 
 msgctxt "#33182"
 msgid "Play with cinema mode"
-msgstr "Spela med bioläge"
+msgstr "Spela upp i biografläge"
 
 msgctxt "#33183"
 msgid "Enable the option to play with cinema mode"
@@ -1065,7 +1065,7 @@ msgstr "Vill du synkronisera Rotten Tomatoes-betyg?"
 
 msgctxt "#33191"
 msgid "Restart Emby for Kodi to apply this change?"
-msgstr "Starta om Emby för att Kodi ska tillämpa denna ändring?"
+msgstr "Starta om Emby för Kodi för att tillämpa ändringen?"
 
 msgctxt "#33192"
 msgid "Restart Emby for Kodi"
