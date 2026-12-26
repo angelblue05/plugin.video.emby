@@ -369,7 +369,7 @@ msgstr "Välj huvudserver"
 
 msgctxt "#30608"
 msgid "Username or password cannot be empty"
-msgstr "Användarnamn eller lösenord kan inte vara tomt"
+msgstr "Användarnamnet eller lösenordet får inte vara tomt"
 
 msgctxt "#30609"
 msgid "Unable to connect to the selected server"
@@ -437,7 +437,7 @@ msgstr "Ta bort fil från Emby?"
 
 msgctxt "#33016"
 msgid "Play trailers?"
-msgstr "Spela trailers?"
+msgstr "Spela upp trailrar?"
 
 msgctxt "#33018"
 msgid "Gathering boxsets"
