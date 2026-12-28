@@ -575,7 +575,7 @@ msgstr "Ta bort allt cachelagrat bildmaterial?"
 
 msgctxt "#33087"
 msgid "Reset all Emby add-on settings?"
-msgstr "Återställa alla inställningar för Emby-insticksmodulen?"
+msgstr "Återställ alla inställningar för Emby-insticksmodulen?"
 
 msgctxt "#33088"
 msgid ""
@@ -869,11 +869,11 @@ msgstr "Det går inte att ansluta till Emby."
 
 msgctxt "#33147"
 msgid "Your access to Emby is restricted."
-msgstr "Din tillgång till Emby är begränsad."
+msgstr "Din åtkomst till Emby är begränsad."
 
 msgctxt "#33148"
 msgid "Your access to this server is restricted."
-msgstr "Din åtkomst till denna server är begränsad."
+msgstr "Din åtkomst till den här servern är begränsad."
 
 msgctxt "#33149"
 msgid "Unable to connect to this server."
@@ -953,7 +953,7 @@ msgstr "Maskera känslig information i loggen (gäller inte Kodi-loggning)"
 
 msgctxt "#33165"
 msgid "Failed to create backup"
-msgstr "Misslyckades med att skapa säkerhetskopia"
+msgstr "Det gick inte att skapa en säkerhetskopia"
 
 msgctxt "#33166"
 msgid "(dynamic)"
@@ -993,7 +993,7 @@ msgstr ""
 msgctxt "#33173"
 msgid "Forget about the previous sync? This is not recommended."
 msgstr ""
-"Vill du glömma den föregående synkroniseringen? Det rekommenderas inte."
+"Vill du bortse från den föregående synkroniseringen? Det rekommenderas inte."
 
 msgctxt "#33174"
 msgid "Paging - download threads (default: 3)"
@@ -1075,7 +1075,7 @@ msgstr "Starta om Emby för Kodi"
 
 msgctxt "#33193"
 msgid "Restarting..."
-msgstr "Startar om..."
+msgstr "Startar om …"
 
 msgctxt "#33194"
 msgid "Manage libraries"
