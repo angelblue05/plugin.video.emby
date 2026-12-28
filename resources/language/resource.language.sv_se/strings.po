@@ -1034,7 +1034,7 @@ msgstr "Startar om för att installera programfixen"
 
 msgctxt "#33182"
 msgid "Play with cinema mode"
-msgstr "Spela med bioläge"
+msgstr "Nyligen registrerade utvecklare"
 
 msgctxt "#33183"
 msgid "Enable the option to play with cinema mode"
