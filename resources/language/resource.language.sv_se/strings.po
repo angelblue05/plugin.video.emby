@@ -653,7 +653,7 @@ msgstr ""
 msgctxt "#33104"
 msgid "Find more info in the github wiki/Create-and-restore-from-backup."
 msgstr ""
-"Mer information finns i GitHub-wikin under Create-and-restore-from-backup."
+"Mer information finns på GitHub-wikisidan Create-and-restore-from-backup."
 
 msgctxt "#33105"
 msgid "Enable the context menu"
